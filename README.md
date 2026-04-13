@@ -1,1 +1,0 @@
-# coventry-course-scraper
